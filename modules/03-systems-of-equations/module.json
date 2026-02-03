@@ -1,0 +1,16 @@
+{
+  "id": "03-systems-of-equations",
+  "title": "Systems of Linear Equations",
+  "subtitle": "Gaussian elimination and row reduction",
+  "description": "Coming soon.",
+  "estimatedMinutes": 45,
+  "status": "planned",
+  "generation": {
+    "minSlides": 8,
+    "maxSlides": 12,
+    "targetSeconds": 480,
+    "referenceFiles": [],
+    "enableImages": true,
+    "preset": "linear_algebra"
+  }
+}

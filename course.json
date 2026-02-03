@@ -1,0 +1,56 @@
+{
+  "id": "linear-algebra",
+  "version": "0.1.0",
+  "title": "Linear Algebra for AI",
+  "subtitle": "The mathematical foundation of machine learning and data science",
+  "description": "Master the language of AI: vectors, matrices, transformations, and eigenvalues—with Python code to ground every concept.",
+
+  "overview": "Linear algebra is the mathematical backbone of modern AI and machine learning. This course teaches you to think in vectors and matrices, with every concept grounded in executable Python code.\n\nYou won't just memorize formulas—you'll build intuition for what linear transformations actually do, visualize high-dimensional spaces, and understand why eigenvalues matter for everything from Google's PageRank to neural networks.\n\nThe AI tutor can verify its own math through code execution, making this subject especially well-suited for reliable, interactive learning.",
+
+  "branding": {
+    "tagline": "The language of AI, grounded in code",
+    "accentColor": "#6366F1"
+  },
+
+  "prerequisites": [
+    "Basic algebra (solving equations, working with variables)",
+    "Familiarity with Python basics helpful but not required",
+    "No prior linear algebra experience needed"
+  ],
+
+  "learningOutcomes": [
+    "Understand vectors, matrices, and their geometric interpretations",
+    "Perform matrix operations and understand their computational meaning",
+    "Solve systems of linear equations using Gaussian elimination",
+    "Grasp linear independence, span, and basis—the core of vector spaces",
+    "Compute and interpret determinants and inverses",
+    "Find eigenvalues and eigenvectors and understand their applications",
+    "Apply linear algebra concepts using NumPy and SymPy",
+    "Connect abstract concepts to real AI/ML applications"
+  ],
+
+  "sourceAttribution": "Inspired by Gilbert Strang's MIT 18.06 and 3Blue1Brown's Essence of Linear Algebra.",
+
+  "terminologyMapping": [],
+
+  "modules": [
+    "01-vectors-and-spaces",
+    "02-matrix-operations",
+    "03-systems-of-equations",
+    "04-vector-spaces",
+    "05-linear-transformations",
+    "06-determinants",
+    "07-eigenvalues-eigenvectors",
+    "08-applications-to-ai"
+  ],
+
+  "estimatedTotalHours": 10,
+
+  "pricing": {
+    "tier": "free",
+    "previewModules": ["01-vectors-and-spaces", "02-matrix-operations"]
+  },
+
+  "status": "planned",
+  "plannedLaunch": "2026-Q2"
+}

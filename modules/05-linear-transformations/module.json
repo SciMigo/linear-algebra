@@ -1,0 +1,16 @@
+{
+  "id": "05-linear-transformations",
+  "title": "Linear Transformations",
+  "subtitle": "Functions that preserve vector structure",
+  "description": "Coming soon.",
+  "estimatedMinutes": 45,
+  "status": "planned",
+  "generation": {
+    "minSlides": 8,
+    "maxSlides": 12,
+    "targetSeconds": 480,
+    "referenceFiles": [],
+    "enableImages": true,
+    "preset": "linear_algebra"
+  }
+}

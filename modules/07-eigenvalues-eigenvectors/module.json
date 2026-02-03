@@ -1,0 +1,16 @@
+{
+  "id": "07-eigenvalues-eigenvectors",
+  "title": "Eigenvalues and Eigenvectors",
+  "subtitle": "The directions that don't rotate",
+  "description": "Coming soon.",
+  "estimatedMinutes": 45,
+  "status": "planned",
+  "generation": {
+    "minSlides": 8,
+    "maxSlides": 12,
+    "targetSeconds": 480,
+    "referenceFiles": [],
+    "enableImages": true,
+    "preset": "linear_algebra"
+  }
+}

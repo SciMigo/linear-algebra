@@ -1,0 +1,16 @@
+{
+  "id": "01-vectors-and-spaces",
+  "title": "Vectors and Vector Spaces",
+  "subtitle": "What are vectors? From arrows to abstract spaces",
+  "description": "Coming soon.",
+  "estimatedMinutes": 45,
+  "status": "planned",
+  "generation": {
+    "minSlides": 8,
+    "maxSlides": 12,
+    "targetSeconds": 480,
+    "referenceFiles": [],
+    "enableImages": true,
+    "preset": "linear_algebra"
+  }
+}

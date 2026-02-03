@@ -1,0 +1,16 @@
+{
+  "id": "08-applications-to-ai",
+  "title": "Applications to AI/ML",
+  "subtitle": "PCA, SVD, and why this matters for machine learning",
+  "description": "Coming soon.",
+  "estimatedMinutes": 45,
+  "status": "planned",
+  "generation": {
+    "minSlides": 8,
+    "maxSlides": 12,
+    "targetSeconds": 480,
+    "referenceFiles": [],
+    "enableImages": true,
+    "preset": "linear_algebra"
+  }
+}
